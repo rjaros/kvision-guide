@@ -72,5 +72,4 @@ There is also support for type-safe websocket connections and SSE (server-sent e
 * Type-safe REST connectivity
 * Integrated JS router
 * Compatible with modern browsers (MS Edge, Firefox, Chrome, Safari, Opera)
-* [Karma](https://karma-runner.github.io/) testing framework support
 

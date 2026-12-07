@@ -2,6 +2,12 @@
 
 Check this page when upgrading to a new version of KVision. Any backwards-incompatibilities will be described here. This is an evolving framework and things may change as refactorings and improvements take place, but we aim to keep the core as stable as possible.
 
+\----
+
+KVision 10.0.0 contains a rewritten maps module, based on new Leaflet 2 API. See [Leaflet migration guide](https://github.com/Leaflet/Leaflet/blob/main/MIGRATION.md) for more details.
+
+\----
+
 This is the list of incompatibilities you may encounter when migrating your application to KVision 9.4.0:
 
 * jQuery 4.0.0 supports ES modules. When using jQuery module, modify the content of the `webpack.config.d/jquery.js` file like this:
